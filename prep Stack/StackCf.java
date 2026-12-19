@@ -1,6 +1,6 @@
 
 import java.util.Stack;
-public class StackCf {
+public class StackCf {//using java collection framework
     
         public static void main(String[] args) {
        // Stack s = new Stack();

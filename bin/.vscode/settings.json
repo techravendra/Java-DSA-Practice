@@ -1,0 +1,11 @@
+{
+  "java.autobuild.enabled": false,
+  "java.project.outputPath": "bin",
+  "code-runner.runInTerminal": true,
+  "code-runner.saveFileBeforeRun": true,
+  "code-runner.executorMap": {
+    "java": "cd $dir && javac -d \"$workspaceRoot\\bin\" $fileName && java -cp \"$workspaceRoot\\bin\" $fileNameWithoutExt"
+  }
+}
+
+    
