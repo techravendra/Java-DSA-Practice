@@ -4,7 +4,7 @@ public class NextSmallerLeft {
     public static void main (String args[]){
         int arr[] = {6,8,0,1,3};
         Stack<Integer> s = new Stack <>();
-        int nextGreater[] = new int[arr.length];
+        int nsl[] = new int[arr.length];
 
         for(int i =0;i<arr.length;i++){
            //1while
@@ -14,17 +14,17 @@ public class NextSmallerLeft {
            
            //2 if else
             if(s.isEmpty()){
-                nextGreater[i] = -1;
+                nsl[i] = -1;
 
             }else{
-                nextGreater[i] = arr[s.peek()];
+                nsl[i] = arr[s.peek()];
             }
 
             //3 push in s
             s.push(i);
         }
-        for(int i = 0;i<nextGreater.length;i++){
-            System.out.print(nextGreater[i]+" ");
+        for(int i = 0;i<nsl.length;i++){
+            System.out.print(nsl[i]+" ");
 
         }System.out.println();
     }
