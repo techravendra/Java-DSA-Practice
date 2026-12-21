@@ -7,7 +7,7 @@ public class StockSpan {
 
         for(int i = 1;i<stock.length;i++){
             int currPrice = stock[i];
-            while(!s.isEmpty() && currPrice>stock[s.peek()]){//mtlb jab tak stack empty na ho aur current price top element se bada ho tab tak pop karte raho
+            while(!s.isEmpty() && currPrice>=stock[s.peek()]){//mtlb jab tak stack empty na ho aur current price top element se bada ho tab tak pop karte raho
                 s.pop();
 
             }

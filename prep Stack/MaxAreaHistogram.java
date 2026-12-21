@@ -17,9 +17,10 @@ public class MaxAreaHistogram {
            
            //2 if else
             if(s.isEmpty()){
-                nsr[i] = -1;
+                nsr[i] = arr.length;
 
             }else{
+                //top
                 nsr[i] = s.peek();
             }
 

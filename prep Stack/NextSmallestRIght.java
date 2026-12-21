@@ -1,7 +1,7 @@
 //next smller right
 
     public static void main (String args[]){
-        int arr[] = {6,8,0,1,3};
+        int arr[] = {2,1,5,6,2,3};
         Stack<Integer> s = new Stack <>();
         int nextSmaller[] = new int[arr.length];
 

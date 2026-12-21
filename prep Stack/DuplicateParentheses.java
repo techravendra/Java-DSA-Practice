@@ -38,6 +38,6 @@ public class DuplicateParentheses {
     public static void main(String[] args) {
         String str1 = "((a+b))";//true
         String str2 = " (a-b)";//false
-        System.out.println(isDuplicate(str1));
+        System.out.println(isDuplicate(str2));
     }
 }
